@@ -17,6 +17,8 @@
 | 15 | Environment support? | Indoor smooth surface | Yes | - | Yes |
 | 16 | Interaction type? | Physical movement feedback (flag) | Yes | Yes | - |
 | 17 | How does the bot engage users? | Shows mechanical flag movement when detecting obstacles | Yes | Yes | - |
+
+
 3.1 OBJECTIVES
 
 To create a simple and low-cost autonomous robot
