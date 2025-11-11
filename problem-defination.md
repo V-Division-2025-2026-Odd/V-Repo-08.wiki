@@ -1,7 +1,7 @@
 | Sl. No | Questions | Answers | Objectives | Functions | Constraints |
 |--------|----------|---------|-----------|----------|-------------|
 | 1 | Should the bot solve a real problem? | Yes, it must detect obstacles and avoid them | Yes | Yes | - |
-| 2 | What is the maximum size of the bot? | Below 1.5 × 1.5 × 1.5 ft | - | - | Yes |
+| 2 | What is the maximum size of the bot? | Below 30x30x30cm | - | - | Yes |
 | 3 | Can the bot work without internet? | Yes, it works fully offline | Yes | Yes | - |
 | 4 | Continuous working duration? | Minimum 2–3 hours | - | - | Yes |
 | 5 | Command handling capacity? | Fully automatic, no manual commands | Yes | Yes | - |
